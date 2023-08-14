@@ -14,6 +14,6 @@ git submodule init
 git submodule update
 ```
 
-Nun muss noch die URL für die Gleitzeitkonto-Website gespeichert werden. Hierzu in `./Webserver/url.json` die URL im Format `"https://abc.cdef.domain.com:1234/bla/bla/bla#btccatstime-display"` speichern. Diese Datei ebenfalls unter `./Extension` speichern.
+Nun müssen noch die URLs für die Gleitzeitkonto-Website gespeichert werden. Hierzu in `./Webserver/url.json` die vollständige URL zur internen "Meine Zeitenübersicht"-Seite speichern (gemäß [API-Sepzifikation](https://github.com/julius-boettger/gleitzeitkonto-api#constructor)). In `./Extension/url.json` muss nur der Hauptteil der Adresse gespeichert werden: `"https://abc.cdef.domain.com:1234"`
 
 Mit dem Ausführen des NPM-Scripts 'publishProject' sollte der Webserver und die Erweiterungen unter `./compressed` generiert werden. 
