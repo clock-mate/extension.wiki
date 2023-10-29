@@ -18,8 +18,8 @@
     <li>In Firefox neuen Tab mit <code>about:addons</code> öffnen</li>
     <li>Links "Erweiterungen" auswählen</li>
     <li>"Erweiterungen verwalten" Einstellungsrad klicken</li>
-    <li>"Add-on aus Datei installieren..." klicken</li>
-    <img src="./Assets/Firefox-installation.png" alt="Installation in Firefox" style="width: 70%;">
+    <li>"Add-on aus Datei installieren..." klicken</li><br>
+    <img src="https://github.com/NilsPvR/Gleitzeitkonto-Browser/assets/58894308/c27d7337-3ad4-442b-ac37-76a17ad73c0e" alt="Installation in Firefox" style="width: 70%;"><br>
     <li>In die Adressleiste <code>%UserProfile%\AppData\Local\Programs\Gleitzeitkonto-Browser</code> eingeben und "Gleitzeitkonto-Browser-Firefox.xpi" auswählen</li>
     <li>"Öffnen" klicken</li>
     <li>Fertig! 🥳</li>
