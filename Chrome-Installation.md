@@ -9,7 +9,7 @@
 <details><summary><b>❓ Ordner nicht offen / Drag und Drop funktioniert nicht</b></summary>
 <ol>
     <li>"Entpackte Erweiterung laden" klicken<br>
-    <img src="./Assets/chrome-installation.png" alt="Installation in Chrome" style="width: 70%;">
+    <img src="https://github.com/NilsPvR/Gleitzeitkonto-Browser/assets/58894308/ea8dfc30-48bb-4351-8034-e9416712a205" alt="Installation in Chrome" style="width: 70%;">
     </li>
     <li>In die Adressleiste <code>%UserProfile%\AppData\Local\Programs\Gleitzeitkonto-Browser</code> eingeben und "Chrome-Edge(Chromium)" auswählen</li>
     <li>"Ordner auswählen" klicken</li>
