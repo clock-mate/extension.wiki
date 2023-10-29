@@ -1,5 +1,3 @@
-# Firefox
-
 1. Der Installations-Ordner wurde bei der Installation automatisch geöffnet
 2. Datei mit dem Namen: "Gleitzeitkonto-Browser-Firefox.xpi" öffnen
 3. Firefox zum Öffnen wählen + "OK" klicken<br>
