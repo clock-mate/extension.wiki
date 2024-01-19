@@ -1,0 +1,1 @@
+Bitte wähle für welchen Browser die Erweiterung installiert werden soll über das Menü an der rechten Seite.
