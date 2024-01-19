@@ -1,7 +1,8 @@
 1. In Edge neuen Tab mit `about:extensions` öffnen
 2. Links "Entwicklermodus" aktivieren<br>
     <img src="https://github.com/NilsPvR/Gleitzeitkonto-Browser/assets/58894308/9fd9b746-9dea-43fe-b04e-635eb6646503" style="height: 150px;" alt="Entwicklermodus in Edge aktivieren"><br>
-3. Der Installations-Ordner wurde bei der Installation automatisch geöffnet
+3. Klicke im Installationsprogramm auf "Ordner öffnen". Es öffnet sich der Explorer.<br>
+    <img src="https://github.com/NilsPvR/Gleitzeitkonto-Browser/assets/58894308/4d9a2c17-07a3-4edf-8610-eb05243d2d6a" alt="Screenshot von Ordner öffnen Button">
 4. Per Drag und Drop den Ordner "Chrome-Edge(Chromium)" in das Fenster ziehen<br>
     <img src="https://github.com/NilsPvR/Gleitzeitkonto-Browser/assets/58894308/5b18dae5-9778-4b69-9963-8961444ead6b" alt="Per Drag und drop die Erweiterung hinzufügen" style="width: 70%;"><br>
 5. Fertig! 🥳
