@@ -1,4 +1,5 @@
-1. Der Installations-Ordner wurde bei der Installation automatisch geöffnet
+1. Klicke im Installationsprogramm auf "Ordner öffnen". Es öffnet sich der Explorer.<br>
+    <img src="https://github.com/NilsPvR/Gleitzeitkonto-Browser/assets/58894308/4d9a2c17-07a3-4edf-8610-eb05243d2d6a" alt="Screenshot von Ordner öffnen Button">
 2. Datei mit dem Namen: "Gleitzeitkonto-Browser-Firefox.xpi" öffnen
 3. Firefox zum Öffnen wählen + "OK" klicken<br>
 <img src="https://github.com/NilsPvR/Gleitzeitkonto-Browser/assets/58894308/da4fe876-7573-4fe9-a834-9f6aaede02bc" alt="Erweiterungsdatei mit Firefox öffnen." style="height: 250px;"><br>
