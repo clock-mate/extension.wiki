@@ -1,3 +1,6 @@
+> ### 🚨 Edge wird nicht mehr unterstützt
+> Untenstehend ist nur die alte Vorgehensweise vor v2.0.0 zum Hinzufügen einer Erweiterung in Edge.
+
 1. In Edge neuen Tab mit `about:extensions` öffnen
 2. Links "Entwicklermodus" aktivieren<br>
     <img src="https://github.com/NilsPvR/Gleitzeitkonto-Browser/assets/58894308/9fd9b746-9dea-43fe-b04e-635eb6646503" style="height: 150px;" alt="Entwicklermodus in Edge aktivieren"><br>
