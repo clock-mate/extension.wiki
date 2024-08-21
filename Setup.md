@@ -31,6 +31,6 @@ npm install
 In `src/extension/contentscript/url.json` muss nun der Hauptteil der URL zum internen Fiori gespeichert werden: `"https://abc.cdef.domain.com:1234"`
 
 ```bash
-# build the browser extension in /compressed
+# browser extension builden in /compressed
 npm run publish
 ```
